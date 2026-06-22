@@ -1,0 +1,14 @@
+"use strict";
+var fruits = ['Apple', 'Orange', 'Banana'];
+console.log(fruits);
+fruits.sort();
+console.log(fruits);
+console.log(fruits.pop());
+fruits.push('papaya');
+console.log(fruits);
+console.log(fruits.indexOf('papaya'));
+console.log(fruits.fill("Gauva", 0, 1));
+console.log(fruits.includes("Apple"));
+console.log(fruits.join("-"));
+console.log(fruits.unshift("Apple"));
+console.log(fruits);
