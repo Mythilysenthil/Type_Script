@@ -1,6 +1,7 @@
-import promptSync from "prompt-sync";
+import * as fs from "fs";
 
-const prompt = promptSync();
-let rating: number = Number(prompt("Average Rating: "));
+const lines = fs.readFileSync("Input.txt", "utf8").split(/\r?\n/);
+
+let rating: number = Number(lines[23]);
 let roundrating: number = Math.round(rating);
 console.log("Rounded Rating: " + roundrating);

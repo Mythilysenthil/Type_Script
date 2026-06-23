@@ -1,7 +1,7 @@
-import promptSync from "prompt-sync";
+import * as fs from "fs";
+const lines = fs.readFileSync("Input.txt", "utf8").split(/\r?\n/);
 
-const prompt = promptSync();
-let radius: number = Number(prompt("Enter radius: "));
-const pi: number = 3.14;
-let area: number = pi * radius * radius;
-console.log(area);
+let radius: number = Number(lines[3]);
+let area: number = 3.14 * radius * radius;
+console.log("Radius = " + radius);
+console.log("Area = " + area);

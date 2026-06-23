@@ -1,5 +1,5 @@
-import promptSync from "prompt-sync";
+import * as fs from "fs";
 
-const prompt = promptSync();
-let score = prompt("Game Score: ");
+const lines = fs.readFileSync("Input.txt", "utf8").split(/\r?\n/);
+let score = lines[500];
 console.log("Your score is " + score + ".");

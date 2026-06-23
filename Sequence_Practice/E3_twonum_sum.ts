@@ -1,6 +1,9 @@
-import promptSync from "prompt-sync";
-const prompt = promptSync();
-let first: number = Number(prompt("Enter first integer: "));
-let second: number =Number(prompt("Enter the second: "));
-let sum:number = first+second;
+import * as fs from "fs";
+
+const lines = fs.readFileSync("Input.txt", "utf8").split(/\r?\n/);
+
+let first: number = Number(lines[4]);
+let second: number = Number(lines[5]);
+let sum: number = first + second;
+
 console.log("The sum of " + first + " and " + second + " is: " + sum);

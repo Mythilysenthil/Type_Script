@@ -1,16 +1,22 @@
-import promptSync from "prompt-sync";
+import * as fs from "fs";
 
-const prompt = promptSync();
+const lines = fs.readFileSync("Input.txt", "utf8").split(/\r?\n/);
 
+let index = 14;
 let totalPrice: number = 0;
 let choice: string = "yes";
 let itemNumber: number = 1;
 
 while (choice.toLowerCase() === "yes") {
-    let price: number = Number(prompt("Enter the price of item "+itemNumber));
-    let quantity: number = Number(prompt("Enter the quantity of item"+ itemNumber));
-    totalPrice = totalPrice + (price * quantity);
-    choice = prompt("Do you want to enter another item? (yes/no): ");
+
+    let price: number = Number(lines[index++]);
+    let quantity: number = Number(lines[index++]);
+
+    totalPrice += price * quantity;
+
+    choice = lines[index++] ?? "no";
+
     itemNumber++;
 }
+
 console.log("Total Price: " + totalPrice);
