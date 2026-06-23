@@ -1,9 +1,8 @@
-import promptSync from "prompt-sync";
-
-const prompt = promptSync();
-let age: number = Number(prompt(""));
-if (age >= 4) {
-    console.log("Eligible");
-} else {
-    console.log("Not Eligible");
-}
+let i: number = 10;
+let sum: number = 0;
+let n: number = 1;
+do {
+    sum += n;
+    n++;
+} while (n <= i);
+console.log("Sum of series =", sum);

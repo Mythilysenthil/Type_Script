@@ -1,8 +1,4 @@
-import promptSync from "prompt-sync";
-
-const prompt = promptSync();
-
-let num: number = Number(prompt("Enter a number: "));
+let num: number = 12345;
 let sum: number = 0;
 while (num > 0) {
     let digit = num % 10;

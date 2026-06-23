@@ -1,10 +1,8 @@
-import promptSync from "prompt-sync";
+let age: number = 25;
 
-const prompt = promptSync();
-let age:number = Number(prompt("Enter the age: "));
-if (age > 18 && age < 55){
-    console.log("Eligile");
+if (age > 18 && age < 55) {
+    console.log("Eligible");
 }
-else{
-    console.log("Not Eligible")
+else {
+    console.log("Not Eligible");
 }

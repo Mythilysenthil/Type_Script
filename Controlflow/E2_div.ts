@@ -1,8 +1,5 @@
-import promptSync from "prompt-sync";
+let num: number = 14;
 
-const prompt = promptSync();
-
-let num: number = Number(prompt("Enter a number: "));
 if (num % 7 === 0) {
     console.log(`${num} is divisible by 7`);
 }

@@ -1,8 +1,4 @@
-import promptSync from "prompt-sync";
-
-const prompt = promptSync();
-
-let c: string = prompt("Enter a character: ");
+let c:string = 'a';
 if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z')) {
     console.log(`Given '${c}' is an alphabet`);
 }
